@@ -1,0 +1,11 @@
+# Local/private source files
+*.pdf
+*.doc
+*.docx
+*.zip
+*.rar
+
+# OS/editor files
+Thumbs.db
+.DS_Store
+desktop.ini
